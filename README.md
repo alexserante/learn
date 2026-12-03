@@ -1,1 +1,1 @@
-# pycheck.io
+# repository to learn code
